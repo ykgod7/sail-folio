@@ -12,4 +12,22 @@ body {
   display: block;
   width: 100%;
   height: 100%;
+  /* 터치로 배를 몰 때 화면이 스크롤되거나 확대되지 않게 */
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.debug-stats {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  margin: 0;
+  padding: 6px 8px;
+  font: 12px/1.4 ui-monospace, Consolas, monospace;
+  color: #fff;
+  background: rgb(0 0 0 / 0.55);
+  border-radius: 4px;
+  pointer-events: none;
 }
