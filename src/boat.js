@@ -1,8 +1,8 @@
 import * as THREE from 'three'
 
 // 단위: 미터, 초, 라디안
-const MAX_FORWARD_SPEED = 12
-const MAX_REVERSE_SPEED = 4.5
+const MAX_FORWARD_SPEED = 15
+const MAX_REVERSE_SPEED = 6
 // 아래 세 값은 "목표값에 다가가는 빠르기"다. 클수록 빨리 따라가고 관성이 약하다.
 // 예: 3이면 1초 뒤 목표의 95%에 닿는다 (1 - e^-3).
 const ACCELERATION = 3 // 키를 누르고 있을 때
